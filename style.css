@@ -97,6 +97,7 @@ nav {
 
 h1, .intro, h2, p {
     text-align: center;
+    padding-top: 10rem;
 }
 
 .display {
