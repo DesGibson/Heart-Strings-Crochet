@@ -197,7 +197,7 @@ input, select {
     border-style: solid;
     border-color: #fcd0d9;
 }
- input[type=submit] {
+ button {
     width: 100%;
     background-color: #912b48;
     color: #fcd0d9;
