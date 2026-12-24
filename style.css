@@ -16,6 +16,11 @@ body {
     padding: 1rem;
 }
 
+.essay a {
+    text-decoration: none;
+    color: #610027;
+}
+
 .gall {
     width: 70%;
     margin: 0 15%;
@@ -97,10 +102,6 @@ nav {
 
 h1, .intro, h2, p {
     text-align: center;
-}
-
-h1 {
-    padding-top: 10rem;
 }
 
 .display {
